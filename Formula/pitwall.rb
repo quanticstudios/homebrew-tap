@@ -2,28 +2,28 @@
 class Pitwall < Formula
   desc "Terminal multiplexer for coding agents"
   homepage "https://github.com/quanticstudios/pitwall"
-  version "0.3.24"
+  version "0.3.25"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.24/pitwall_darwin_arm64.tar.gz"
-      sha256 "d835b467785b1d4e09d71968bc6cbc5b70d88a5e04943e3833cdf005f5cd091e"
+      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.25/pitwall_darwin_arm64.tar.gz"
+      sha256 "9065620f9ed53ca4ebc856c51751cebc7011e679228d9b42eab809b5c1e772e9"
     end
     on_intel do
-      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.24/pitwall_darwin_amd64.tar.gz"
-      sha256 "c2065160a7d5f76eb96779f075e7bf84390b87fec86bcb78f0d89c0c504954a5"
+      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.25/pitwall_darwin_amd64.tar.gz"
+      sha256 "e8e812ac297d1804a7dd44df3eed6ecf5a2437aeaba14189e78579bbb5ed3621"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.24/pitwall_linux_arm64.tar.gz"
-      sha256 "91316be1452c19c47a987cc2b7c0870ce23f6ce4e445e4a31ded17d83df2d8fc"
+      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.25/pitwall_linux_arm64.tar.gz"
+      sha256 "a40a06205cb7580cda53f091302c2bea935409293c3af1c9b9cf80c86f964d1a"
     end
     on_intel do
-      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.24/pitwall_linux_amd64.tar.gz"
-      sha256 "cc26a7cdc2d200870e50ad066e2daac85949e45015ca3cea39f9cb3c1533425d"
+      url "https://github.com/quanticstudios/pitwall/releases/download/v0.3.25/pitwall_linux_amd64.tar.gz"
+      sha256 "7774a6d359fda4f1c216508a35fce0e848ca51eb506ab9862cdffe5a5c6c48f3"
     end
   end
 
